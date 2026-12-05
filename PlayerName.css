@@ -1,0 +1,152 @@
+.player-page {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5fff2, #f2edff);
+  font-family: "Trebuchet MS", sans-serif;
+  color: #29213d;
+}
+
+.player-header {
+  width: 100%;
+  height: 75px;
+  background: linear-gradient(90deg, #7752c9, #9b70e8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 45px;
+  color: white;
+}
+
+.player-header h2 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.player-header span {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.player-main {
+  min-height: calc(100vh - 75px);
+  padding: 25px 5%;
+}
+
+.player-back {
+  background: white;
+  color: #7046bd;
+  border: 2px solid #d8c9f5;
+  border-radius: 25px;
+  padding: 10px 23px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.player-back:hover {
+  background: #7046bd;
+  color: white;
+}
+
+.player-card {
+  width: 100%;
+  max-width: 480px;
+  margin: 15px auto 30px;
+  padding: 30px;
+  background: white;
+  border: 2px solid #eee7fa;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(85, 58, 130, 0.12);
+}
+
+.player-card h1 {
+  color: #6942b1;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.player-subtitle {
+  color: #888092;
+  font-size: 15px;
+}
+
+.player-character {
+  width: 120px;
+  height: 95px;
+  margin: 25px auto 10px;
+  border-radius: 50%;
+  background: #eee6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.player-character img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.player-card h2 {
+  color: #7046bd;
+  margin: 12px 0 25px;
+  font-size: 24px;
+}
+
+.player-input-section {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.player-input-section label {
+  display: block;
+  color: #6741ad;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.player-input-section input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #e4d9f7;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+}
+
+.player-input-section input:focus {
+  border-color: #8052d1;
+}
+
+.start-game-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #7950c8, #a078e7);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-game-btn:hover {
+  transform: scale(1.04);
+}
+
+@media (max-width: 500px) {
+  .player-header {
+    padding: 0 15px;
+  }
+
+  .player-header h2 {
+    font-size: 17px;
+  }
+
+  .player-card {
+    padding: 20px;
+  }
+}
